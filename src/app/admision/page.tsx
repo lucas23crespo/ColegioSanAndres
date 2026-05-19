@@ -73,7 +73,7 @@ export default function AdmisionPage() {
           >
             ADMISIÓN
             <br />
-            <span style={{ color: "#762123" }}>SAN ANDRÉS</span>
+            <span style={{ color: "#762123" }}>LYONS SCHOOL</span>
           </h1>
         </div>
       </section>
@@ -89,10 +89,10 @@ export default function AdmisionPage() {
               <span style={{ color: "#762123" }}>TU FAMILIA</span>
             </h2>
             <p className="leading-relaxed mb-6" style={{ fontFamily: "var(--font-dm)", fontSize: "1rem", color: "rgba(26,26,26,0.7)", maxWidth: "480px" }}>
-              Unirse al Colegio San Andrés es comenzar un camino de formación que deja huella. Buscamos familias comprometidas con la educación integral, que compartan nuestra visión de una comunidad basada en valores, excelencia y servicio.
+              Unirse a Lyons School es comenzar un camino de formación que deja huella. Buscamos familias comprometidas con la educación integral, que compartan nuestra visión de una comunidad basada en valores, excelencia y servicio.
             </p>
             <p className="leading-relaxed" style={{ fontFamily: "var(--font-dm)", fontSize: "1rem", color: "rgba(26,26,26,0.7)", maxWidth: "480px" }}>
-              Nuestro proceso de admisión está diseñado para conocerse mutuamente — no para filtrar, sino para asegurar que cada estudiante encuentre en San Andrés el mejor lugar para crecer.
+              Nuestro proceso de admisión está diseñado para conocerse mutuamente — no para filtrar, sino para asegurar que cada estudiante encuentre en Lyons School el mejor lugar para crecer.
             </p>
           </div>
           <div data-aos="fade-up" data-aos-delay="150">

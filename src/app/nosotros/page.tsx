@@ -11,7 +11,7 @@ const stats = [
 ];
 
 const timeline = [
-  { year: "1979", title: "Fundación", body: "Colegio San Andrés abre sus puertas en Las Condes con 80 estudiantes y una visión clara: formar personas íntegras para el Chile del futuro." },
+  { year: "1979", title: "Fundación", body: "Lyons School abre sus puertas en Las Condes con 80 estudiantes y una visión clara: formar personas íntegras para el Chile del futuro." },
   { year: "1995", title: "Expansión académica", body: "Incorporamos los programas de Media Superior con enfoque universitario y lanzamos nuestro primer intercambio internacional con instituciones en Canadá y España." },
   { year: "2005", title: "Certificación internacional", body: "Obtuvimos la certificación de excelencia académica del MINEDUC y nos convertimos en referente de innovación pedagógica en la Región Metropolitana." },
   { year: "2015", title: "Campus renovado", body: "Inauguramos las nuevas instalaciones: laboratorios de ciencias, teatro, canchas profesionales y el centro de artes que hoy alberga más de 400 alumnos por semestre." },
@@ -79,7 +79,7 @@ export default function NosotrosPage() {
               <span style={{ color: "#762123" }}>COLEGIO</span>
             </h2>
             <p className="leading-relaxed mb-6" style={{ fontFamily: "var(--font-dm)", fontSize: "1rem", color: "rgba(26,26,26,0.7)", maxWidth: "480px" }}>
-              En Colegio San Andrés creemos que la educación es el acto más humano y transformador que existe. Desde 1979 formamos jóvenes íntegros, curiosos y valientes, capaces de contribuir al bien común con excelencia y carácter.
+              En Lyons School creemos que la educación es el acto más humano y transformador que existe. Desde 1979 formamos jóvenes íntegros, curiosos y valientes, capaces de contribuir al bien común con excelencia y carácter.
             </p>
             <p className="leading-relaxed" style={{ fontFamily: "var(--font-dm)", fontSize: "1rem", color: "rgba(26,26,26,0.7)", maxWidth: "480px" }}>
               Somos una comunidad diversa unida por valores compartidos: la curiosidad intelectual, la dignidad de cada persona, el honor en cada acción y la bondad como forma de vida.
@@ -179,7 +179,7 @@ export default function NosotrosPage() {
       <section style={{ background: "#1a1a1a", padding: "100px 8vw", textAlign: "center" }}>
         <p className="eyebrow mb-6" style={{ color: "rgba(255,255,255,0.4)" }}>¿Quieres ser parte?</p>
         <h2 className="font-display font-bold uppercase text-white" style={{ fontSize: "clamp(2.5rem, 5vw, 6rem)", lineHeight: 0.9, marginBottom: "40px" }}>
-          ÚNETE A<br /><span style={{ color: "#762123" }}>SAN ANDRÉS</span>
+          ÚNETE A<br /><span style={{ color: "#762123" }}>LYONS SCHOOL</span>
         </h2>
         <div className="flex items-center justify-center gap-4">
           <a href="/admision" className="btn-primary">Proceso de admisión →</a>

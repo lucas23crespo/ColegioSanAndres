@@ -1,4 +1,5 @@
 import { Phone, MapPin, Mail, Globe, Share2, AtSign, Play } from "lucide-react";
+import Image from "next/image";
 
 const quickLinks = [
   { label: "Nuestra Misión", href: "#mision" },
@@ -28,7 +29,7 @@ export default function Footer() {
         <div className="max-w-7xl mx-auto px-6 lg:px-10 py-16 flex flex-col md:flex-row items-center justify-between gap-8">
           <div>
             <h3 className="font-display text-3xl md:text-4xl font-bold text-white mb-2">
-              Sé parte de San Andrés
+              Sé parte de Lyons School
             </h3>
             <p className="text-white/50 text-sm max-w-sm">
               Inicia el proceso de admisión hoy y descubre por qué somos el colegio
@@ -57,11 +58,14 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
           {/* Brand */}
           <div>
-            <div className="flex items-center gap-3 mb-5">
-              <div className="w-10 h-10 rounded-full bg-gradient-to-br from-violet-600 to-blue-500 flex items-center justify-center text-white font-bold text-sm font-display">
-                SA
-              </div>
-              <span className="text-white font-display font-semibold">Colegio San Andrés</span>
+            <div className="flex items-center mb-5">
+              <Image
+                src="/full-logo.svg"
+                alt="Lyons School"
+                width={150}
+                height={34}
+                className="h-8 w-auto"
+              />
             </div>
             <p className="text-white/40 text-sm leading-relaxed">
               Formando líderes íntegros para Chile y el mundo desde 1983.
@@ -116,7 +120,7 @@ export default function Footer() {
               </li>
               <li className="flex items-start gap-3">
                 <Mail size={15} className="text-violet-400 shrink-0 mt-0.5" />
-                <p className="text-white/70 text-sm">admisiones@colegiosanandres.cl</p>
+                <p className="text-white/70 text-sm">admisiones@lyonsschool.cl</p>
               </li>
               <li className="flex items-start gap-3">
                 <MapPin size={15} className="text-violet-400 shrink-0 mt-0.5" />
@@ -156,7 +160,7 @@ export default function Footer() {
       <div className="border-t border-white/06">
         <div className="max-w-7xl mx-auto px-6 lg:px-10 py-5 flex flex-col sm:flex-row items-center justify-between gap-3">
           <p className="text-white/25 text-xs">
-            © {new Date().getFullYear()} Colegio San Andrés. Todos los derechos reservados.
+            © {new Date().getFullYear()} Lyons School. Todos los derechos reservados.
           </p>
           <div className="flex gap-6">
             {["Política de privacidad", "Términos de uso", "Mapa del sitio"].map((l) => (

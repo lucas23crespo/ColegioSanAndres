@@ -7,7 +7,7 @@ const slides = [
     name: "Nuestra Misión",
     designation: "Formamos líderes con propósito",
     quote:
-      "En Colegio San Andrés creemos que la verdadera educación va más allá del aula. Formamos jóvenes íntegros, capaces de pensar con claridad, actuar con honor y servir con compasión en un mundo que los necesita.",
+      "En Lyons School creemos que la verdadera educación va más allá del aula. Formamos jóvenes íntegros, capaces de pensar con claridad, actuar con honor y servir con compasión en un mundo que los necesita.",
     src: "https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=800&q=80",
   },
   {
@@ -21,7 +21,7 @@ const slides = [
     name: "Pasiones & Talentos",
     designation: "Cada alumno es un mundo",
     quote:
-      "Desde teatro y orquesta hasta robótica y debate internacional — en San Andrés existe un espacio para cada pasión. Contamos con más de 40 actividades extraprogramáticas que amplían los horizontes de nuestros estudiantes.",
+      "Desde teatro y orquesta hasta robótica y debate internacional — en Lyons School existe un espacio para cada pasión. Contamos con más de 40 actividades extraprogramáticas que amplían los horizontes de nuestros estudiantes.",
     src: "https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?w=800&q=80",
   },
 ];

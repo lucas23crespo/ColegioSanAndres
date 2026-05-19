@@ -46,7 +46,7 @@ export default function Credibility() {
           data-aos="fade-up"
           data-aos-delay="200"
         >
-          Durante más de 40 años, Colegio San Andrés ha formado líderes íntegros que
+          Durante más de 40 años, Lyons School ha formado líderes íntegros que
           transforman Chile y el mundo. Nuestro compromiso con la excelencia académica y
           el desarrollo humano nos ha posicionado como referente de la educación privada en el país.
         </p>

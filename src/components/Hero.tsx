@@ -52,7 +52,7 @@ export default function Hero() {
       <div className="relative z-10 max-w-5xl mx-auto px-6 text-center">
         {/* Mission paragraph */}
         <p className="hero-animate hero-animate-delay-1 text-white/75 text-base md:text-lg max-w-2xl mx-auto leading-relaxed mb-8 font-[var(--font-inter)]">
-          En Colegio San Andrés, cada estudiante es conocido, valorado y desafiado
+          En Lyons School, cada estudiante es conocido, valorado y desafiado
           a alcanzar su máximo potencial. Formamos personas íntegras, curiosas y
           comprometidas con Chile y el mundo.
         </p>

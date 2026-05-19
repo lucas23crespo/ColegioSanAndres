@@ -18,9 +18,9 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  title: "Colegio San Andrés — Formando líderes para Chile y el mundo",
+  title: "Lyons School — Formando líderes para Chile y el mundo",
   description:
-    "Colegio San Andrés es una institución educativa de excelencia en Chile, comprometida con el desarrollo integral de cada estudiante a través de relaciones significativas y oportunidades únicas.",
+    "Lyons School es una institución educativa de excelencia en Chile, comprometida con el desarrollo integral de cada estudiante a través de relaciones significativas y oportunidades únicas.",
 };
 
 export default function RootLayout({

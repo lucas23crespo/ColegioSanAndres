@@ -8,7 +8,7 @@ const modules = [
   {
     micro: "Conoce más sobre /",
     title: "NUESTRA MISIÓN",
-    body: "En Colegio San Andrés creemos que cada estudiante lleva en sí un potencial único. Nuestra misión es crear un ambiente donde ese potencial florezca — académica, artística y personalmente.",
+    body: "En Lyons School creemos que cada estudiante lleva en sí un potencial único. Nuestra misión es crear un ambiente donde ese potencial florezca — académica, artística y personalmente.",
     extra:
       "Nuestra comunidad está conformada por más de 200 educadores comprometidos con la excelencia y el desarrollo integral. Trabajamos con metodologías activas, aprendizaje basado en proyectos y tutoría personalizada para que ningún estudiante quede atrás.",
     href: "#mision",
@@ -72,7 +72,7 @@ export default function Editorial() {
               <div className="absolute inset-0 bg-gradient-to-tr from-black/50 to-transparent" />
               {/* Floating accent */}
               <div className="absolute top-6 left-6 bg-violet-600/90 backdrop-blur-sm rounded-xl px-4 py-2">
-                <span className="text-white text-xs font-semibold tracking-wider uppercase">San Andrés</span>
+                <span className="text-white text-xs font-semibold tracking-wider uppercase">Lyons School</span>
               </div>
             </div>
             {/* Decorative squares */}

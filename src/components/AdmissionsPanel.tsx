@@ -11,7 +11,7 @@ const steps = [
   {
     num: "02",
     label: "Visita al colegio",
-    body: "Conoce nuestras instalaciones, conversa con profesores y descubre la comunidad San Andrés en persona.",
+    body: "Conoce nuestras instalaciones, conversa con profesores y descubre la comunidad Lyons School en persona.",
   },
   {
     num: "03",
@@ -68,9 +68,7 @@ export default function AdmissionsPanel() {
           >
             ÚNETE A
             <br />
-            <span style={{ color: "#762123" }}>SAN</span>
-            <br />
-            ANDRÉS
+            <span style={{ color: "#762123" }}>LYONS SCHOOL</span>
           </h2>
 
           <p
@@ -166,18 +164,12 @@ export default function AdmissionsPanel() {
         >
           {/* Logo */}
           <div className="flex items-center gap-3">
-            <div
-              className="w-7 h-7 flex items-center justify-center"
-              style={{ background: "#762123" }}
-            >
-              <span className="text-white font-display font-bold" style={{ fontSize: "0.6rem" }}>SA</span>
-            </div>
-            <span
-              className="font-display font-bold uppercase text-white/50"
-              style={{ fontSize: "0.6rem", letterSpacing: "0.2em" }}
-            >
-              Colegio San Andrés
-            </span>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/full-logo.svg"
+              alt="Lyons School"
+              style={{ height: "20px", width: "auto", opacity: 0.5 }}
+            />
           </div>
 
           {/* Contact */}
@@ -186,7 +178,7 @@ export default function AdmissionsPanel() {
             style={{ fontFamily: "var(--font-dm)", fontSize: "0.62rem", letterSpacing: "0.06em" }}
           >
             <span>+56 2 2345 6789</span>
-            <span>admision@sanandres.cl</span>
+            <span>admision@lyonsschool.cl</span>
             <span>Las Condes, Santiago</span>
           </div>
 

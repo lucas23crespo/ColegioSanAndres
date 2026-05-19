@@ -12,7 +12,7 @@ const actividades = [
 
 const eventos = [
   { mes: "Abril", nombre: "Semana de las Artes", desc: "Una semana dedicada a exposiciones, conciertos y obras de teatro protagonizadas por nuestros estudiantes." },
-  { mes: "Junio", nombre: "Olimpiadas San Andrés", desc: "Competencia deportiva interna que une a todos los cursos en un día de celebración y espíritu de comunidad." },
+  { mes: "Junio", nombre: "Olimpiadas Lyons School", desc: "Competencia deportiva interna que une a todos los cursos en un día de celebración y espíritu de comunidad." },
   { mes: "Agosto", nombre: "Feria Científica", desc: "Proyectos de investigación presentados por estudiantes de todos los niveles, evaluados por jurados externos." },
   { mes: "Octubre", nombre: "Festival Intercultural", desc: "Celebración de la diversidad con gastronomía, música y tradiciones de las familias de nuestra comunidad." },
   { mes: "Noviembre", nombre: "Noche de Gala", desc: "Ceremonia anual de reconocimiento a la excelencia académica, artística y de liderazgo estudiantil." },
@@ -80,7 +80,7 @@ export default function ComunidadPage() {
               <span style={{ color: "#762123" }}>JUNTOS</span>
             </h2>
             <p className="leading-relaxed mb-6" style={{ fontFamily: "var(--font-dm)", fontSize: "1rem", color: "rgba(26,26,26,0.7)", maxWidth: "480px" }}>
-              En San Andrés la comunidad no es un complemento — es el corazón del colegio. Más de 1.200 estudiantes, 8.000 egresados, cientos de familias y docentes comprometidos forman una red de apoyo que dura toda la vida.
+              En Lyons School la comunidad no es un complemento — es el corazón del colegio. Más de 1.200 estudiantes, 8.000 egresados, cientos de familias y docentes comprometidos forman una red de apoyo que dura toda la vida.
             </p>
             <p className="leading-relaxed" style={{ fontFamily: "var(--font-dm)", fontSize: "1rem", color: "rgba(26,26,26,0.7)", maxWidth: "480px" }}>
               La vida estudiantil está diseñada para que cada alumno encuentre su lugar — en el deporte, las artes, el liderazgo o el servicio. Porque la educación integral se vive, no solo se estudia.
@@ -223,7 +223,7 @@ export default function ComunidadPage() {
               <br />ACTIVAS
             </h2>
             <p className="leading-relaxed mb-6" style={{ fontFamily: "var(--font-dm)", fontSize: "1rem", color: "rgba(255,255,255,0.75)", maxWidth: "480px" }}>
-              El Centro de Padres y Apoderados de San Andrés es un espacio activo de participación, apoyo y colaboración. Organizamos talleres, actividades y canales de comunicación directa con el equipo directivo.
+              El Centro de Padres y Apoderados de Lyons School es un espacio activo de participación, apoyo y colaboración. Organizamos talleres, actividades y canales de comunicación directa con el equipo directivo.
             </p>
             <p className="leading-relaxed" style={{ fontFamily: "var(--font-dm)", fontSize: "1rem", color: "rgba(255,255,255,0.75)", maxWidth: "480px" }}>
               Creemos que la alianza familia-colegio es el pilar más poderoso en la formación de nuestros estudiantes.
@@ -252,7 +252,7 @@ export default function ComunidadPage() {
         <p className="eyebrow mb-6">¿Quieres ser parte?</p>
         <h2 className="font-display font-bold uppercase" style={{ fontSize: "clamp(2.5rem, 5vw, 6rem)", lineHeight: 0.9, color: "#1a1a1a", marginBottom: "40px" }}>
           ÚNETE A
-          <br /><span style={{ color: "#762123" }}>SAN ANDRÉS</span>
+          <br /><span style={{ color: "#762123" }}>LYONS SCHOOL</span>
         </h2>
         <div className="flex items-center justify-center gap-4 flex-wrap">
           <a href="/admision" className="btn-primary">Proceso de admisión →</a>

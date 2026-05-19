@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { Search, X, Menu } from "lucide-react";
+import Image from "next/image";
 import TextRoll from "@/components/ui/text-roll";
 
 const navLinks = [
@@ -54,18 +55,28 @@ export default function Header() {
           scrolled ? "header-scrolled" : "bg-transparent"
         }`}
       >
-        <div className="max-w-screen-2xl mx-auto px-6 lg:px-12 h-[70px] flex items-center justify-between">
+        <div
+          style={{
+            maxWidth: "1536px",
+            margin: "0 auto",
+            height: "70px",
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "space-between",
+            paddingLeft: "64px",
+            paddingRight: "64px",
+          }}
+        >
           {/* Logo */}
-          <a href="/" className="flex items-center gap-3 group z-10">
-            <div
-              className="w-11 h-11 flex items-center justify-center border-2 border-[#762123]"
-              style={{ background: "#762123" }}
-            >
-              <span className="text-white font-display font-bold text-sm tracking-wider">SA</span>
-            </div>
-            <span className={`font-bold text-xs tracking-widest uppercase hidden sm:block ${scrolled ? "text-[#1a1a1a]" : "text-white"}`}>
-              Colegio San Andrés
-            </span>
+          <a href="/" style={{ display: "flex", alignItems: "center", zIndex: 10 }}>
+            <Image
+              src={scrolled ? "/full-logo-blue.svg" : "/full-logo.svg"}
+              alt="Lyons School"
+              width={140}
+              height={62}
+              style={{ height: "62px", width: "auto", display: "block" }}
+              priority
+            />
           </a>
 
           {/* Desktop nav actions */}
@@ -112,7 +123,7 @@ export default function Header() {
             <Search size={16} className="text-[#762123] shrink-0" />
             <input
               type="text"
-              placeholder="Buscar en Colegio San Andrés…"
+              placeholder="Buscar en Lyons School…"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               className="flex-1 bg-transparent text-[#1a1a1a] placeholder-gray-400 text-sm outline-none font-display"

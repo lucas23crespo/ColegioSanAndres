@@ -69,7 +69,7 @@ export default function CredibilityPanel() {
         className="flex flex-col justify-center z-10"
         style={{ width: "45%", background: "#f8f4ef", paddingLeft: "8vw", paddingRight: "5vw", paddingTop: "100px", paddingBottom: "80px" }}
       >
-        <p className="eyebrow" style={{ marginBottom: "24px" }}>Por qué San Andrés</p>
+        <p className="eyebrow" style={{ marginBottom: "24px" }}>Por qué Lyons School</p>
         <h2
           className="display-heading"
           style={{ fontSize: "clamp(2.5rem, 4vw, 5rem)", marginBottom: "56px" }}
