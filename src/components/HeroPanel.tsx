@@ -106,7 +106,7 @@ export default function HeroPanel() {
               Conocer más →
             </a>
             <a href="#" className="btn-white">
-              Admisión 2025
+              Admisión 2026
             </a>
           </div>
         </div>
